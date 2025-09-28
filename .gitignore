@@ -1,0 +1,5 @@
+# Local development artifacts
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
