@@ -1,0 +1,17 @@
+# Local virtual envs and Python cache
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter artifacts
+.ipynb_checkpoints/
+
+# Local secrets
+.env
+
+# Local logs and outputs
+/tests/logs/
+*.log
+
+# OS files
+.DS_Store
